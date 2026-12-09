@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 2604813406554047886
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8400475120606121133
+  },
+  "m_Name": "",
+  "movieAssetBundleName": "scenario/movie/bg_mv_01band_20_ep7",
+  "drawType": 0,
+  "isLoop": 0,
+  "finishOffset": 0.0,
+  "isBlackFade": 0,
+  "duration": 0.009999999776482582,
+  "viewTexture": {
+    "m_FileID": 0,
+    "m_PathID": 5437203978502541032
+  }
+}

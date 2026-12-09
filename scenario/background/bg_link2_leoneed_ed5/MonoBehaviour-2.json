@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 5547389723041907624
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8400475120606121133
+  },
+  "m_Name": "",
+  "movieAssetBundleName": "scenario/movie/bg_link2_leoneed_ed5",
+  "drawType": 0,
+  "isLoop": 0,
+  "finishOffset": 0.0,
+  "isBlackFade": 0,
+  "duration": 0.009999999776482582,
+  "viewTexture": {
+    "m_FileID": 0,
+    "m_PathID": 1349189978246526194
+  }
+}

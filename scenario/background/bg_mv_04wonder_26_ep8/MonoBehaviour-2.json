@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -3576721209088133826
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -8400475120606121133
+  },
+  "m_Name": "",
+  "movieAssetBundleName": "scenario/movie/bg_mv_04wonder_26_ep8",
+  "drawType": 0,
+  "isLoop": 1,
+  "finishOffset": 0.0,
+  "isBlackFade": 1,
+  "duration": 2.0,
+  "viewTexture": {
+    "m_FileID": 0,
+    "m_PathID": 1580590883563926786
+  }
+}
